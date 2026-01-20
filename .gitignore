@@ -1,0 +1,20 @@
+# Power BI Files
+*.pbix.tmp
+~*.pbix
+
+# Personal Data
+*.xlsx
+*.csv
+!sample_portfolio.csv
+
+# API Keys
+.env
+credentials.json
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Temporary Files
+*.tmp
+*.bak
